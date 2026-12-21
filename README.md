@@ -153,7 +153,7 @@ Welcome to my project collection! This section contains my academic assignments,
 
 | Project | Description |
 |:---|:---|
-| 📂 [Industry Talk 1 Poster](https://github.com/HaimiAiril/HaimiAiril.github.io/tree/main/poster) | From Developer to CEO, TIS Webinar reflection poster |
+| 📂 [Industry Talk 1 Poster](https://github.com/HaimiAiril/HaimiAiril.github.io/tree/main/poster) | Assignment 2: From Developer to CEO, TIS Webinar reflection poster |
 | 📂 [PC Assembly and Disassembly](https://github.com/HaimiAiril/HaimiAiril.github.io/tree/main/pc-assembly) | Practical lab on opening and reassembling a desktop PC |
 | 📂 [Design Thinking TIS Group 6](https://github.com/haimiairil/HaimiAiril.github.io/blob/main/Design_thinking/Design%20Thinking%20TIS%20group%206.pdf) | Design thinking project exploring ways to support people with ADHD in their daily lives
 | 📂 [Visit to NALI](https://github.com/HaimiAiril/HaimiAiril.github.io/tree/main/nali-visit) | TIS Assignment 1: Group 6 visit to NALI |
