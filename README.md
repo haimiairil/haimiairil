@@ -157,6 +157,7 @@ Welcome to my project collection! This section contains my academic assignments,
 | 📂 [PC Assembly and Disassembly](https://github.com/HaimiAiril/HaimiAiril.github.io/tree/main/pc-assembly) | Practical lab on opening and reassembling a desktop PC |
 | 📂 [Design Thinking TIS Group 6](https://github.com/haimiairil/HaimiAiril.github.io/blob/main/Design_thinking/Design%20Thinking%20TIS%20group%206.pdf) | Design thinking project exploring ways to support people with ADHD in their daily lives
 | 📂 [Visit to NALI](https://github.com/HaimiAiril/HaimiAiril.github.io/tree/main/nali-visit) | TIS Assignment 1: Group 6 visit to NALI |
+| 📁 [TIS Times Newsletter](https://github.com/haimiairil/HaimiAiril.github.io/blob/main/Assignment4-TIS-Times/TIS_Times_Newsletter_Group%206%20(6).pdf) | TIS Assignment 4: Group 6 newsletter on Industry Talk 4.0, Future Career for CS/IT Graduates |
 
 
 ## 📖 CURRENTLY LEARNING
